@@ -1,0 +1,26 @@
+﻿@model AStarAttendance.Web.Models.Students.StudentFileViewModel
+@using AStarAttendance.Web.Controllers
+@using AStarAttendance.Web.Extensions
+@using AStarAttendance.Domain.Entities.Student
+@using Newtonsoft.Json
+
+@{
+    ViewData["Title"] = "Student Chronology";
+}
+
+<div class="card">
+    <div class="card-title file-page">
+        <div>
+            <h1>@Model.Student.Forename  @Model.Student.Surname</h1>
+            <h5>Registration Group: @Model.Student.RegistrationGroup</h5>
+        </div>
+    </div>
+
+    <div class="card-body">
+        <!-- Student Chronology Tab -->
+        <div class="tab-pane fade show active mb-4" id="student-actions" role="tabpanel" aria-labelledby="student-actions-tab">
+            <astar-student-event-list student="@JsonConvert.SerializeObject(Model.Student.StudentIdentifier)"></astar-student-event-list>
+        </div>
+    </div>
+</div>
+

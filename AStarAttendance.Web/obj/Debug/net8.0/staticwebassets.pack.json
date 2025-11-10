@@ -1,0 +1,305 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\Images\\about-what.svg",
+      "PackagePath": "staticwebassets\\Images\\about-what.svg"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\Images\\about-who.svg",
+      "PackagePath": "staticwebassets\\Images\\about-who.svg"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\Images\\astarlogo-purple-transparent.png",
+      "PackagePath": "staticwebassets\\Images\\astarlogo-purple-transparent.png"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\Images\\astarlogo.svg",
+      "PackagePath": "staticwebassets\\Images\\astarlogo.svg"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\Images\\cross.svg",
+      "PackagePath": "staticwebassets\\Images\\cross.svg"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\Images\\crosshair.svg",
+      "PackagePath": "staticwebassets\\Images\\crosshair.svg"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\Images\\in-progress.svg",
+      "PackagePath": "staticwebassets\\Images\\in-progress.svg"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\Images\\info-circle.svg",
+      "PackagePath": "staticwebassets\\Images\\info-circle.svg"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\Images\\tick.svg",
+      "PackagePath": "staticwebassets\\Images\\tick.svg"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\Images\\whatdoesitdo-quickandeasy.svg",
+      "PackagePath": "staticwebassets\\Images\\whatdoesitdo-quickandeasy.svg"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\css\\astar-form.css",
+      "PackagePath": "staticwebassets\\css\\astar-form.css"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\css\\astar-popup.css",
+      "PackagePath": "staticwebassets\\css\\astar-popup.css"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\css\\attendance-statistics-table.css",
+      "PackagePath": "staticwebassets\\css\\attendance-statistics-table.css"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\css\\change-indicator.css",
+      "PackagePath": "staticwebassets\\css\\change-indicator.css"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\css\\charts-css-bar-overrides.css",
+      "PackagePath": "staticwebassets\\css\\charts-css-bar-overrides.css"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\css\\charts-css-column-overrides.css",
+      "PackagePath": "staticwebassets\\css\\charts-css-column-overrides.css"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\css\\gauge.css",
+      "PackagePath": "staticwebassets\\css\\gauge.css"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\css\\mode-switch.css",
+      "PackagePath": "staticwebassets\\css\\mode-switch.css"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\css\\slider-checkbox.css",
+      "PackagePath": "staticwebassets\\css\\slider-checkbox.css"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\js\\BulkCommentModal.js",
+      "PackagePath": "staticwebassets\\js\\BulkCommentModal.js"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\js\\RegistrationGroupFilter.js",
+      "PackagePath": "staticwebassets\\js\\RegistrationGroupFilter.js"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\js\\Utilities.js",
+      "PackagePath": "staticwebassets\\js\\Utilities.js"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\js\\ValidatePercentages.js",
+      "PackagePath": "staticwebassets\\js\\ValidatePercentages.js"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\js\\astar-web-components.umd.js",
+      "PackagePath": "staticwebassets\\js\\astar-web-components.umd.js"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\js\\bar-charts.js",
+      "PackagePath": "staticwebassets\\js\\bar-charts.js"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\js\\date-utilities.js",
+      "PackagePath": "staticwebassets\\js\\date-utilities.js"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\js\\shared-charting.js",
+      "PackagePath": "staticwebassets\\js\\shared-charting.js"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\js\\stage-impact-charting.js",
+      "PackagePath": "staticwebassets\\js\\stage-impact-charting.js"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\js\\student-filter.js",
+      "PackagePath": "staticwebassets\\js\\student-filter.js"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\js\\tables.js",
+      "PackagePath": "staticwebassets\\js\\tables.js"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\js\\year-to-date-attendance-charting.js",
+      "PackagePath": "staticwebassets\\js\\year-to-date-attendance-charting.js"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\lib\\chartjs\\Chart.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\chartjs\\Chart.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\lib\\chartjs\\chartjs-plugin-annotation.js",
+      "PackagePath": "staticwebassets\\lib\\chartjs\\chartjs-plugin-annotation.js"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\lib\\chartjs\\chartjs-plugin-datalabels@0.7.0.js",
+      "PackagePath": "staticwebassets\\lib\\chartjs\\chartjs-plugin-datalabels@0.7.0.js"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "C:\\Users\\Adamb\\Downloads\\A Star Attendance - Coding Test\\AStarAttendance\\AStarAttendance.Web\\wwwroot\\lib\\popper\\popper.min.js",
+      "PackagePath": "staticwebassets\\lib\\popper\\popper.min.js"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.AStarAttendance.Web.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.AStarAttendance.Web.props",
+      "PackagePath": "build\\AStarAttendance.Web.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.AStarAttendance.Web.props",
+      "PackagePath": "buildMultiTargeting\\AStarAttendance.Web.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.AStarAttendance.Web.props",
+      "PackagePath": "buildTransitive\\AStarAttendance.Web.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

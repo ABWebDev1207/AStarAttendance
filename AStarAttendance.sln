@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.1.32421.90
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AStarAttendance.Domain", "AStarAttendance.Domain\AStarAttendance.Domain.csproj", "{9604582B-AE1E-4D89-A77B-67E99A4258B3}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AStarAttendance.Web", "AStarAttendance.Web\AStarAttendance.Web.csproj", "{23CFC835-15A8-4250-B184-D4F752A2393B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{1E957042-3ED8-4E1E-B4A5-E7DAF3901B4B}"
+	ProjectSection(SolutionItems) = preProject
+		.editorconfig = .editorconfig
+		..\.gitattributes = ..\.gitattributes
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9604582B-AE1E-4D89-A77B-67E99A4258B3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9604582B-AE1E-4D89-A77B-67E99A4258B3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9604582B-AE1E-4D89-A77B-67E99A4258B3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9604582B-AE1E-4D89-A77B-67E99A4258B3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{23CFC835-15A8-4250-B184-D4F752A2393B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{23CFC835-15A8-4250-B184-D4F752A2393B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{23CFC835-15A8-4250-B184-D4F752A2393B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{23CFC835-15A8-4250-B184-D4F752A2393B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0E9434AC-3CE0-4E8B-82E1-FF159E610385}
+	EndGlobalSection
+EndGlobal

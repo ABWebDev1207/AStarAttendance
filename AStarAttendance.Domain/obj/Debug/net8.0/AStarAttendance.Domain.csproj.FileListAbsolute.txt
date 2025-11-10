@@ -1,0 +1,12 @@
+C:\Users\Adamb\Downloads\A Star Attendance - Coding Test\AStarAttendance\AStarAttendance.Domain\obj\Debug\net8.0\AStarAttendance.Domain.csproj.AssemblyReference.cache
+C:\Users\Adamb\Downloads\A Star Attendance - Coding Test\AStarAttendance\AStarAttendance.Domain\obj\Debug\net8.0\AStarAttendance.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Adamb\Downloads\A Star Attendance - Coding Test\AStarAttendance\AStarAttendance.Domain\obj\Debug\net8.0\AStarAttendance.Domain.AssemblyInfoInputs.cache
+C:\Users\Adamb\Downloads\A Star Attendance - Coding Test\AStarAttendance\AStarAttendance.Domain\obj\Debug\net8.0\AStarAttendance.Domain.AssemblyInfo.cs
+C:\Users\Adamb\Downloads\A Star Attendance - Coding Test\AStarAttendance\AStarAttendance.Domain\obj\Debug\net8.0\AStarAttendance.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Adamb\Downloads\A Star Attendance - Coding Test\AStarAttendance\AStarAttendance.Domain\bin\Debug\net8.0\AStarAttendance.Domain.deps.json
+C:\Users\Adamb\Downloads\A Star Attendance - Coding Test\AStarAttendance\AStarAttendance.Domain\bin\Debug\net8.0\AStarAttendance.Domain.dll
+C:\Users\Adamb\Downloads\A Star Attendance - Coding Test\AStarAttendance\AStarAttendance.Domain\bin\Debug\net8.0\AStarAttendance.Domain.pdb
+C:\Users\Adamb\Downloads\A Star Attendance - Coding Test\AStarAttendance\AStarAttendance.Domain\obj\Debug\net8.0\AStarAttendance.Domain.dll
+C:\Users\Adamb\Downloads\A Star Attendance - Coding Test\AStarAttendance\AStarAttendance.Domain\obj\Debug\net8.0\refint\AStarAttendance.Domain.dll
+C:\Users\Adamb\Downloads\A Star Attendance - Coding Test\AStarAttendance\AStarAttendance.Domain\obj\Debug\net8.0\AStarAttendance.Domain.pdb
+C:\Users\Adamb\Downloads\A Star Attendance - Coding Test\AStarAttendance\AStarAttendance.Domain\obj\Debug\net8.0\ref\AStarAttendance.Domain.dll

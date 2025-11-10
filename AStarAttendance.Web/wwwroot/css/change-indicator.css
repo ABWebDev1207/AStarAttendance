@@ -1,0 +1,27 @@
+﻿.change-indicator {
+    /* glyphicons-minus */
+    --change-indicator-icon: "\E434";
+    --change-indicator-color: var(--font-color);
+}
+
+    .change-indicator:before {
+        font-family: "Glyphicons Regular";
+        content: var(--change-indicator-icon);
+        padding-right: 0.5rem;
+        color: var(--change-indicator-color);
+    }
+
+    .change-indicator.positive {
+        /* glyphicons-chevron-up */
+        --change-indicator-icon: "\E601";
+        --change-indicator-color: var(--green);
+    }
+
+    .change-indicator.neutral {
+    }
+
+    .change-indicator.negative {
+        /* glyphicons-chevron-down */
+        --change-indicator-icon: "\E602";
+        --change-indicator-color: var(--danger);
+    }

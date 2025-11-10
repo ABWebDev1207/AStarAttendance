@@ -1,0 +1,107 @@
+﻿@using AStarAttendance.Web.Controllers
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - A Star Attendance</title>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/popper/popper.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/dayjs@1/dayjs.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dayjs@1/plugin/advancedFormat.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dayjs@1/plugin/weekday.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dayjs@1/plugin/updateLocale.min.js"></script>
+    <script>
+        dayjs.extend(window.dayjs_plugin_advancedFormat);
+        dayjs.extend(window.dayjs_plugin_weekday);
+        dayjs.extend(window.dayjs_plugin_updateLocale);
+        dayjs.updateLocale('en', {
+            weekStart: 1 // Monday, because all school weeks start on a Monday
+        });
+    </script>
+
+    <script src="~/lib/chartjs/Chart.bundle.min.js"></script>
+    <script src="~/lib/chartjs/chartjs-plugin-datalabels@0.7.0.js"></script>
+    <script src="~/lib/chartjs/chartjs-plugin-annotation.js"></script>
+
+    <script src="~/js/Utilities.js" asp-append-version="true"></script>
+    <script src="~/js/date-utilities.js" asp-append-version="true"></script>
+    <script src="~/js/student-filter.js" asp-append-version="true"></script>
+    <script src="~/js/shared-charting.js" asp-append-version="true"></script>
+    <script src="~/js/bar-charts.js" asp-append-version="true"></script>
+    <script src="~/js/tables.js" asp-append-version="true"></script>
+    <script src="~/js/year-to-date-attendance-charting.js" asp-append-version="true"></script>
+    <script src="~/js/stage-impact-charting.js" asp-append-version="true"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+
+    <script src="~/js/astar-web-components.umd.js"></script>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/select2@4.0.13/dist/css/select2.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@@ttskch/select2-bootstrap4-theme@1.5.2/dist/select2-bootstrap4.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/charts.css/dist/charts.min.css" />
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+
+    <link rel="stylesheet" href="~/css/site.css" />
+    <link rel="stylesheet" href="~/css/glyphicons.css" />
+    <link rel="stylesheet" href="~/css/gauge.css" />
+    <link rel="stylesheet" href="~/css/slider-checkbox.css" />
+    <link rel="stylesheet" href="~/css/charts-css-bar-overrides.css" />
+    <link rel="stylesheet" href="~/css/charts-css-column-overrides.css" />
+    <link rel="stylesheet" href="~/css/attendance-statistics-table.css" />
+    <link rel="stylesheet" href="~/css/mode-switch.css" />
+    <link rel="stylesheet" href="~/css/change-indicator.css" />
+    <link rel="stylesheet" href="~/css/astar-form.css" />
+    <link rel="stylesheet" href="~/css/astar-popup.css" />
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;900&amp;display=swa" rel="stylesheet">
+
+    @RenderSection("Scripts", required: false)
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-xl mb-3 navbar-custom ">
+            <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">
+                <img class="logo" src="~/Images/astarlogo.svg" alt="A Star Attendance logo" />
+            </a>
+
+            <button class="navbar-toggle navbar-toggler" type="button" data-toggle="collapse" data-target=".nav-collapse"
+                    aria-controls="nav-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="glyphicons glyphicons-menu-hamburger"></span>
+            </button>
+
+            <div class="collapse navbar-collapse nav-collapse">
+                <ul class="navbar-nav mr-auto pr-4 m-4">
+                    <li class="nav-item">
+                        <a class="nav-link nav-link-custom" asp-controller="Student" asp-action="Index">Students</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <div class="only-print">
+        <img class="print-logo" src="~/Images/astarlogo-purple-transparent.png" alt="A Star Attendance logo for printing" />
+    </div>
+
+    <div class="container body-container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="footer">
+    </footer>
+
+</body>
+</html>
+
+<script>
+    $(document).ready(function () {
+        $(function () {
+            $('[data-toggle="tooltip"]').tooltip()
+        })
+    });
+</script>
